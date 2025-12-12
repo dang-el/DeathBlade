@@ -1,0 +1,69 @@
+{
+    "entities": [
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 2.0,
+                    "scaleY": 2.0,
+                    "type": "CTransform",
+                    "x": 100.0,
+                    "y": 200.0
+                },
+                {
+                    "exists": true,
+                    "name": "Idle",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": false,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 42.0,
+                    "y": 78.0
+                },
+                {
+                    "current": 6,
+                    "exists": true,
+                    "max": 6,
+                    "type": "CHealth"
+                },
+                {
+                    "damage": 1,
+                    "exists": true,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": true,
+                    "gravity": 3.0,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": true,
+                    "state": "idle",
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": false,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 0,
+            "tag": "player"
+        }
+    ]
+}

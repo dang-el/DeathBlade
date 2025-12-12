@@ -1,0 +1,2487 @@
+{
+    "entities": [
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 2.0,
+                    "scaleY": 2.0,
+                    "type": "CTransform",
+                    "x": 100.0,
+                    "y": 200.0
+                },
+                {
+                    "exists": true,
+                    "name": "Idle",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": false,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 42.0,
+                    "y": 78.0
+                },
+                {
+                    "current": 6,
+                    "exists": true,
+                    "max": 6,
+                    "type": "CHealth"
+                },
+                {
+                    "damage": 1,
+                    "exists": true,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": true,
+                    "gravity": 3.0,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": true,
+                    "state": "idle",
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": false,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 0,
+            "tag": "player"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 0.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 1,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 64.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 2,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 128.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 3,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 192.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 4,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 256.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 5,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 320.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 6,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 384.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 7,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 576.0,
+                    "y": 736.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 8,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 576.0,
+                    "y": 672.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 9,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 576.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 10,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 576.0,
+                    "y": 544.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 11,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 576.0,
+                    "y": 480.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 12,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 576.0,
+                    "y": 416.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 13,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 576.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 14,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 3.0,
+                    "scaleY": 3.0,
+                    "type": "CTransform",
+                    "x": -160.0,
+                    "y": 704.0
+                },
+                {
+                    "exists": true,
+                    "name": "IdleBombBat",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": false,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 96.0,
+                    "y": 80.0
+                },
+                {
+                    "current": 1,
+                    "exists": true,
+                    "max": 1,
+                    "type": "CHealth"
+                },
+                {
+                    "damage": 1,
+                    "exists": true,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": true,
+                    "positions": [
+                        {
+                            "x": 480.0,
+                            "y": 704.0
+                        },
+                        {
+                            "x": 480.0,
+                            "y": 352.0
+                        },
+                        {
+                            "x": 0.0,
+                            "y": 544.0
+                        },
+                        {
+                            "x": 480.0,
+                            "y": 352.0
+                        },
+                        {
+                            "x": 0.0,
+                            "y": 544.0
+                        },
+                        {
+                            "x": 384.0,
+                            "y": 544.0
+                        },
+                        {
+                            "x": 224.0,
+                            "y": 128.0
+                        }
+                    ],
+                    "speed": 4.093999862670898,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 15,
+            "tag": "NPC"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 768.0,
+                    "y": 672.0
+                },
+                {
+                    "exists": true,
+                    "name": "WoodenFloorHoriz",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": true,
+                    "positions": [
+                        {
+                            "x": 768.0,
+                            "y": 672.0
+                        },
+                        {
+                            "x": 1536.0,
+                            "y": 704.0
+                        }
+                    ],
+                    "speed": 2.2829999923706055,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 16,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 1696.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 17,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 1632.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 18,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 1760.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 19,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 1824.0,
+                    "y": 608.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 20,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2016.0,
+                    "y": 704.0
+                },
+                {
+                    "exists": true,
+                    "name": "WoodenFloorVert",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": true,
+                    "positions": [
+                        {
+                            "x": 2016.0,
+                            "y": 704.0
+                        },
+                        {
+                            "x": 2016.0,
+                            "y": 320.0
+                        }
+                    ],
+                    "speed": 2.677000045776367,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 21,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2112.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 22,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2176.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 23,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2240.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 24,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 3.0,
+                    "scaleY": 3.0,
+                    "type": "CTransform",
+                    "x": 1664.0,
+                    "y": 704.0
+                },
+                {
+                    "exists": true,
+                    "name": "IdleBombBat",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": false,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 55.555999755859375,
+                    "y": 60.683998107910156
+                },
+                {
+                    "current": 3,
+                    "exists": true,
+                    "max": 3,
+                    "type": "CHealth"
+                },
+                {
+                    "damage": 1,
+                    "exists": true,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": true,
+                    "positions": [
+                        {
+                            "x": 1664.0,
+                            "y": 704.0
+                        },
+                        {
+                            "x": 2208.0,
+                            "y": 704.0
+                        },
+                        {
+                            "x": 1600.0,
+                            "y": 416.0
+                        },
+                        {
+                            "x": 1952.0,
+                            "y": 64.0
+                        },
+                        {
+                            "x": 2240.0,
+                            "y": 288.0
+                        },
+                        {
+                            "x": 1856.0,
+                            "y": 256.0
+                        },
+                        {
+                            "x": 2208.0,
+                            "y": 704.0
+                        }
+                    ],
+                    "speed": 3.2279999256134033,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 25,
+            "tag": "NPC"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2304.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "Lava",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "effect": "burning",
+                    "exists": true,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 26,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2432.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "Lava",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 27,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2560.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "Lava",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "effect": "burning",
+                    "exists": true,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 28,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2752.0,
+                    "y": 704.0
+                },
+                {
+                    "exists": true,
+                    "name": "WoodenFloorVert",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": true,
+                    "positions": [
+                        {
+                            "x": 2752.0,
+                            "y": 704.0
+                        },
+                        {
+                            "x": 2752.0,
+                            "y": 224.0
+                        }
+                    ],
+                    "speed": 2.992000102996826,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 29,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2624.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 30,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2688.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 31,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2816.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 32,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2880.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 33,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2944.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 34,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 5.0,
+                    "scaleY": 5.0,
+                    "type": "CTransform",
+                    "x": 2912.0,
+                    "y": 96.0
+                },
+                {
+                    "exists": true,
+                    "name": "IdleBombBat",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": false,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 81.1969985961914,
+                    "y": 92.30799865722656
+                },
+                {
+                    "current": 6,
+                    "exists": true,
+                    "max": 6,
+                    "type": "CHealth"
+                },
+                {
+                    "damage": 2,
+                    "exists": true,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": true,
+                    "positions": [
+                        {
+                            "x": 2912.0,
+                            "y": 96.0
+                        },
+                        {
+                            "x": 2112.0,
+                            "y": 256.0
+                        },
+                        {
+                            "x": 2112.0,
+                            "y": 96.0
+                        },
+                        {
+                            "x": 2656.0,
+                            "y": 256.0
+                        }
+                    ],
+                    "speed": 1.6540000438690186,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 35,
+            "tag": "NPC"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2368.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "effect": "burning",
+                    "exists": true,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 36,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 2496.0,
+                    "y": 352.0
+                },
+                {
+                    "exists": true,
+                    "name": "BrickWall",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": false,
+                    "type": "CPatrol"
+                },
+                {
+                    "exists": false,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 37,
+            "tag": "tile"
+        },
+        {
+            "components": [
+                {
+                    "exists": true,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "type": "CTransform",
+                    "x": 832.0,
+                    "y": 160.0
+                },
+                {
+                    "exists": true,
+                    "name": "Lava",
+                    "type": "CAnimation"
+                },
+                {
+                    "exists": true,
+                    "move": true,
+                    "type": "CBoundingBox",
+                    "vision": false,
+                    "x": 64.0,
+                    "y": 64.0
+                },
+                {
+                    "exists": false,
+                    "type": "CHealth"
+                },
+                {
+                    "exists": false,
+                    "type": "CDamage"
+                },
+                {
+                    "exists": false,
+                    "type": "CInput"
+                },
+                {
+                    "exists": false,
+                    "type": "CGravity"
+                },
+                {
+                    "exists": false,
+                    "type": "CState"
+                },
+                {
+                    "dragging": false,
+                    "exists": true,
+                    "type": "CDraggable"
+                },
+                {
+                    "exists": true,
+                    "positions": [
+                        {
+                            "x": 608.0,
+                            "y": 160.0
+                        },
+                        {
+                            "x": 1056.0,
+                            "y": 160.0
+                        }
+                    ],
+                    "speed": 3.1500000953674316,
+                    "type": "CPatrol"
+                },
+                {
+                    "effect": "burning",
+                    "exists": true,
+                    "type": "CStatusEffect"
+                }
+            ],
+            "id": 38,
+            "tag": "tile"
+        }
+    ]
+}

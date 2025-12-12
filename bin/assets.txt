@@ -1,0 +1,25 @@
+Font Techfont fonts/Techfont.ttf 
+Texture Idle textures/IDLE.png 
+Texture Run textures/RUN.png 
+Texture Attack3 textures/ATTACK3.png 
+Texture Jump textures/JUMP.png
+Animation Jump Jump 5 10
+Animation Attack3 Attack3 6 4 
+Animation Idle Idle 7 7
+Animation Run Run 8 7
+Texture WoodenFloorVert textures/Wooden_Floor_Vertical.png 
+Texture WoodenFloorHoriz textures/Wooden_Floor_Horizontal.png 
+Animation WoodenFloorVert WoodenFloorVert 1 1
+Animation WoodenFloorHoriz WoodenFloorHoriz 1 1
+Texture BrickWall textures/Brick_Wall.png 
+Animation BrickWall BrickWall 1 1
+Texture Lava textures/Lava.png 
+Animation Lava Lava 1 1
+Texture IdleBombBat textures/Idle_Fly.png
+Animation IdleBombBat IdleBombBat 6 7 
+Sound DungeonTheme1 sounds/dungeon_theme_1.wav
+Texture BombBatDeath textures/BombBatDeath.png
+Animation BombBatDeath BombBatDeath 8 7
+Sound EnemyDie sounds/Enemy_Die.wav 
+Sound EnemyHit sounds/Enemy_Hit.wav 
+
